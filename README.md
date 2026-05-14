@@ -29,12 +29,12 @@ flowchart LR
 ### 🌐 API Base URL
 
 ```
-https://stockflow-10z4.onrender.com
+https://stockflow-v1.onrender.com
 ```
 
 ### 📘 Swagger UI
 
-👉 [https://stockflow-10z4.onrender.com/swagger-ui/index.html](https://stockflow-10z4.onrender.com/swagger-ui/index.html)
+👉 [https://stockflow-10z4.onrender.com/swagger-ui/index.html](https://stockflow-v1.onrender.com/swagger-ui/index.html)
 
 ---
 
